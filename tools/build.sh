@@ -113,6 +113,7 @@ emit_footer() { # $1 base
         <ul>
           <li><a href="${base}apps/tv-remote.html">TV Remote for Samsung</a></li>
           <li><a href="${base}apps/unplug.html">Unplug: Auto Offline</a></li>
+          <li><a href="${base}apps/kilo.html">Kilo: Compress Photo to KB</a></li>
           <li><a href="${base}index.html#roadmap">What&rsquo;s next</a></li>
         </ul>
       </div>
@@ -178,6 +179,11 @@ build_page apps/unplug.html        app-unplug.html       "../" apps \
   "Unplug: Auto Offline — Ampliply" \
   "Unplug pauses your phone's internet a few minutes after you lock it, so notifications stop pulling you back. Calls and SMS keep working." \
   "/apps/unplug.html"
+
+build_page apps/kilo.html          app-kilo.html         "../" apps \
+  "Kilo: Compress Photo to KB — Ampliply" \
+  "Type the size your upload form asks for and Kilo returns your photo at or under it, as close to it as the format allows. Offline, no ad gate, no upload." \
+  "/apps/kilo.html"
 
 build_page privacy.html            privacy.html          ""    privacy \
   "Privacy policy — Ampliply" \

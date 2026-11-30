@@ -14,6 +14,7 @@ to render — the scripts only add a theme toggle, the mobile menu and scroll re
 index.html              Home — hero, portfolio, approach, roadmap
 apps/tv-remote.html     TV Remote for Samsung Smart TV
 apps/unplug.html        Unplug: Auto Offline
+apps/kilo.html          Kilo: Compress Photo to KB  (in testing, not on Play yet)
 privacy.html            Master privacy policy  (all apps + this site)
 privacy/tv-remote.html  App supplement — give THIS url to Play Console
 privacy/unplug.html     App supplement — give THIS url to Play Console
@@ -47,6 +48,7 @@ Give Google Play Console the **supplement URL** for each app, not the master:
 |---|---|
 | TV Remote for Samsung Smart TV | `https://ampliply.com/privacy/tv-remote.html` |
 | Unplug: Auto Offline | `https://ampliply.com/privacy/unplug.html` |
+| Kilo: Compress Photo to KB | `https://ampliply.com/privacy/kilo.html` |
 
 That is what Google expects (a policy that comprehensively covers *that* app), while the shared
 legal text stays in one file instead of drifting out of sync across copies. Set the same
@@ -155,8 +157,12 @@ Netlify and Cloudflare Pages, and GitHub Pages reads neither — it serves the r
    registered company, add the legal name and registered address to section 2 of
    `tools/src/privacy.html` ("Who we are") and rebuild. There is a TODO comment at the top of
    that file.
-5. **App status.** Every app card says "On Google Play". If one is still in closed testing, change
-   that badge before launch.
+5. **App status.** TV Remote and Unplug carry an "On Google Play" badge and a store link. Kilo
+   carries "In testing" and a `hello@` mailto instead, because it is not published yet. When it
+   goes live, swap that badge and add the Play button — the markup is in
+   `tools/src/index.html` and `tools/src/app-kilo.html`, and the home page heading
+   ("Two apps live. A third in testing.") and the hero stat ("2 apps on Google Play") need the
+   same edit.
 6. **`PRIVACY_POLICY_URL`.** Done — the Unplug project's `app/build.gradle.kts` now points at
    `https://ampliply.com/privacy/unplug.html`. It needs a rebuild to take effect, and the link
    will 404 until the domain is live. TV Remote renders its policy in-app from
