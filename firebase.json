@@ -11,6 +11,7 @@
       "CNAME",
       "README.md",
       "netlify.toml",
+      ".claude/**",
       "tools/**",
       "**/.DS_Store",
       "**/node_modules/**"

@@ -17,7 +17,11 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 SITE_URL="https://ampliply.com"
+# Default "last updated" for legal pages. A page keeps its own date until its text
+# actually changes, so a document is never re-dated just because another one was —
+# pass an 8th argument to build_page to override it for that page.
 UPDATED="27 November 2026"
+UPDATED_KILO="29 November 2026"
 
 esc() { printf '%s' "$1" | sed -e 's/[&/\]/\\&/g'; }
 
@@ -118,6 +122,7 @@ emit_footer() { # $1 base
           <li><a href="${base}privacy.html">Privacy policy</a></li>
           <li><a href="${base}privacy/tv-remote.html">TV Remote privacy</a></li>
           <li><a href="${base}privacy/unplug.html">Unplug privacy</a></li>
+          <li><a href="${base}privacy/kilo.html">Kilo privacy</a></li>
           <li><a href="${base}terms.html">Terms of use</a></li>
         </ul>
       </div>
@@ -143,14 +148,15 @@ emit_footer() { # $1 base
 HTML
 }
 
-build_page() { # $1 out  $2 src  $3 base  $4 active  $5 title  $6 desc  $7 canonical
+build_page() { # $1 out  $2 src  $3 base  $4 active  $5 title  $6 desc  $7 canonical  [$8 date]
   local out="$1" src="tools/src/$2" base="$3" active="$4" title="$5" desc="$6" path="$7"
+  local updated="${8:-$UPDATED}"
   mkdir -p "$(dirname "$out")"
   {
     emit_head "$base" "$title" "$desc" "$path"
     emit_nav  "$base" "$active"
     printf '<main id="main">\n'
-    sed -e "s/{{BASE}}/$(esc "$base")/g" -e "s/{{UPDATED}}/$(esc "$UPDATED")/g" "$src"
+    sed -e "s/{{BASE}}/$(esc "$base")/g" -e "s/{{UPDATED}}/$(esc "$updated")/g" "$src"
     printf '</main>\n'
     emit_footer "$base"
   } > "$out"
@@ -176,7 +182,7 @@ build_page apps/unplug.html        app-unplug.html       "../" apps \
 build_page privacy.html            privacy.html          ""    privacy \
   "Privacy policy — Ampliply" \
   "The Ampliply privacy policy: what our apps store on your device, the advertising data Google AdMob processes, and your rights." \
-  "/privacy.html"
+  "/privacy.html" "$UPDATED_KILO"
 
 build_page privacy/tv-remote.html  privacy-tv-remote.html "../" privacy \
   "Privacy policy: TV Remote for Samsung Smart TV — Ampliply" \
@@ -187,6 +193,11 @@ build_page privacy/unplug.html     privacy-unplug.html   "../" privacy \
   "Privacy policy: Unplug: Auto Offline — Ampliply" \
   "App-specific privacy disclosures for Unplug: Auto Offline, including how its local VPN works and what it never does with your traffic." \
   "/privacy/unplug.html"
+
+build_page privacy/kilo.html       privacy-kilo.html     "../" privacy \
+  "Privacy policy: Kilo: Compress Photo to KB — Ampliply" \
+  "App-specific privacy disclosures for Kilo: Compress Photo to KB. Photos are compressed entirely on your device and are never uploaded." \
+  "/privacy/kilo.html" "$UPDATED_KILO"
 
 build_page terms.html              terms.html            ""    "" \
   "Terms of use — Ampliply" \

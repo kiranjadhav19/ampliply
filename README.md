@@ -17,6 +17,7 @@ apps/unplug.html        Unplug: Auto Offline
 privacy.html            Master privacy policy  (all apps + this site)
 privacy/tv-remote.html  App supplement — give THIS url to Play Console
 privacy/unplug.html     App supplement — give THIS url to Play Console
+privacy/kilo.html       App supplement — give THIS url to Play Console
 terms.html              Terms of use
 support.html            Support, contact and FAQ
 brand.html              Visual brand sheet
@@ -77,7 +78,7 @@ cd "/Users/admin/Documents/Development/Android Apps/ampliply.com" && firebase de
 ```
 
 That is the whole loop. `.firebaserc` pins the project, and `firebase.json` publishes the
-repository root while excluding `tools/`, the git directory and the other hosts' config — 36 files
+repository root while excluding `tools/`, the git directory and the other hosts' config — 37 files
 in all. `cleanUrls` is deliberately **off** so `/privacy/unplug.html` stays exactly that on every
 host; those URLs go into Play Console and must not start redirecting.
 

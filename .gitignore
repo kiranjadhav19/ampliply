@@ -16,3 +16,6 @@ tmp/
 
 # Firebase Hosting deploy cache
 .firebase/
+
+# Local preview config
+.claude/
