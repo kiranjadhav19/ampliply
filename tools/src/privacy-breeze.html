@@ -1,0 +1,164 @@
+<section class="section page-head">
+  <div class="aura" aria-hidden="true"></div>
+  <div class="container">
+    <p class="crumbs"><a href="{{BASE}}index.html">Ampliply</a><span>/</span><a href="{{BASE}}privacy.html">Privacy</a><span>/</span>Breeze: Universal AC Remote</p>
+    <span class="eyebrow">App privacy supplement</span>
+    <h1>Privacy policy: Breeze: Universal AC Remote</h1>
+    <p class="lede measure">Breeze has no account, no server and no analytics. Everything you set up stays on your
+      phone. The only outside party involved is Google&rsquo;s advertising service, which serves the single banner
+      that keeps the app free. This page sits alongside the
+      <a href="{{BASE}}privacy.html" style="color:var(--accent-text)">Ampliply master privacy policy</a>, which covers
+      your rights and everything common to our apps.</p>
+    <p class="dim">Last updated {{UPDATED}} &middot; Package <code>com.ampliply.acremote</code></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container doc">
+    <aside class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#collect">What Breeze collects</a></li>
+        <li><a href="#device">What is stored on your phone</a></li>
+        <li><a href="#ads">Advertising</a></li>
+        <li><a href="#infrared">Infrared is one-way</a></li>
+        <li><a href="#permissions">Permissions</a></li>
+        <li><a href="#safety">Play Data safety</a></li>
+        <li><a href="#delete">Deleting your data</a></li>
+        <li><a href="#master">Master policy</a></li>
+      </ol>
+    </aside>
+
+    <div class="prose">
+      <div class="callout">
+        <p><strong>The one thing worth knowing.</strong> Breeze itself collects nothing. There is no account, no
+          sign-in, no server of ours, and no analytics, attribution, crash-reporting or session-replay SDK in the
+          app. The names you give your air conditioners, and every setting you choose, stay in the app&rsquo;s
+          private storage on your device.</p>
+        <p>The one exception is advertising: a single banner, served by Google AdMob on two screens, which reads
+          your device&rsquo;s advertising ID. Details are in <a href="#ads">Advertising</a> below.</p>
+      </div>
+
+      <h2 id="collect">What Breeze collects</h2>
+      <p>Nothing. More precisely, nothing reaches us:</p>
+      <ul>
+        <li><strong>No account, no sign-in, no email address</strong>, and no identifier of ours that follows you
+          between sessions.</li>
+        <li><strong>No analytics or usage tracking.</strong> We do not know how often you open the app, which
+          brand you picked, what temperature you set, or whether the app worked for you at all.</li>
+        <li><strong>No crash-reporting SDK.</strong> If Breeze crashes, we only find out if you tell us.</li>
+        <li><strong>No server.</strong> There is no backend to send anything to.</li>
+      </ul>
+      <p>Everything that controls an air conditioner works with the network switched off entirely. You can check
+        this yourself: turn on airplane mode and the app behaves exactly as it always does, minus the banner.</p>
+
+      <h2 id="device">What is stored on your phone</h2>
+      <p>All of it lives in the app&rsquo;s private settings file, inside Android&rsquo;s per&#8209;app sandbox, and
+        none of it is transmitted anywhere.</p>
+      <table>
+        <thead><tr><th>What</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>The names and room labels you give your air conditioners</td><td>So you can tell them apart</td></tr>
+          <tr><td>Which code set each one uses</td><td>So you only run setup once</td></tr>
+          <tr><td>Each unit&rsquo;s last-known settings &mdash; power, mode, temperature, fan, swing, extras</td><td>An air-conditioner remote holds the settings and sends all of them on every press. Without this the app could not control your unit at all.</td></tr>
+          <tr><td>Your four scene presets</td><td>The one-tap Sleep / Boost / Day / Eco buttons</td></tr>
+          <tr><td>Theme, haptics preference, and the time a sleep timer is due to fire</td><td>Your preferences, and so a timer you set on the remote survives closing the app or restarting the phone</td></tr>
+        </tbody>
+      </table>
+      <p>That is the complete list. None of it describes you. If you have Android&rsquo;s own app backup turned on,
+        your phone may include this in your personal Google backup &mdash; that is handled by Android, not by us,
+        and we never see it.</p>
+
+      <h2 id="ads">Advertising</h2>
+      <p>Breeze shows <strong>one small banner</strong> at the bottom of two screens: the home screen and the brand
+        picker. It is served by Google AdMob.</p>
+      <ul>
+        <li><strong>No full-screen ads of any kind.</strong> No interstitials, no video, no rewarded ads, no
+          app-open ads. Those formats are not merely disabled &mdash; they are not integrated into the app at all.</li>
+        <li><strong>The remote screen and every step of setup are completely ad-free.</strong> Nothing you press to
+          make your air conditioner respond ever shares a screen with an ad.</li>
+        <li><strong>No feature waits for an ad.</strong> Nothing in Breeze is gated behind watching anything.</li>
+      </ul>
+      <p>To serve that banner, Google&rsquo;s advertising SDK may access your device&rsquo;s <strong>advertising
+        ID</strong> together with standard technical information such as device type, operating-system version,
+        general region and IP address. Google uses this to select and measure ads. <strong>Breeze does not receive
+        any of it</strong>, and we have no access to it.</p>
+      <ul>
+        <li>Google&rsquo;s policy: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</li>
+        <li>You can reset or delete your advertising ID in <strong>Android Settings &rarr; Google &rarr; Ads</strong>
+          (the exact path varies by phone).</li>
+      </ul>
+      <p>If you are in the <strong>European Economic Area, the United Kingdom or Switzerland</strong>, Breeze shows
+        Google&rsquo;s consent form before the first ad request and asks whether you agree to personalised
+        advertising. You can change that answer at any time from <strong>Settings &rarr; Ad privacy options</strong>
+        inside the app. The <a href="{{BASE}}privacy.html#ads">advertising section of the master policy</a> applies to
+        this app.</p>
+
+      <h2 id="infrared">Infrared is one-way</h2>
+      <p>Breeze controls your air conditioner the same way its own remote does &mdash; by flashing an infrared
+        signal from the emitter built into some phones. This is worth understanding, because it bounds what the app
+        could possibly know:</p>
+      <ul>
+        <li><strong>The phone transmits and receives nothing back.</strong> There is no pairing, no handshake and no
+          channel for your air conditioner to tell the app anything.</li>
+        <li>Breeze cannot read your unit&rsquo;s current settings, its room temperature, its serial number, or
+          whether it is even switched on. It can only send.</li>
+        <li>Transmitting does need Android&rsquo;s <code>TRANSMIT_IR</code> permission, listed below. It is granted
+          automatically at install, with no prompt, because flashing an infrared LED reveals nothing about you.</li>
+      </ul>
+
+      <h2 id="permissions">Permissions and why each one exists</h2>
+      <table>
+        <thead><tr><th>Permission</th><th>Why the app needs it</th></tr></thead>
+        <tbody>
+          <tr><td><code>TRANSMIT_IR</code></td><td>Flashing the infrared emitter &mdash; the entire point of the app. Granted at install with no prompt.</td></tr>
+          <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Loading the banner and the consent form. Nothing else in the app uses the network.</td></tr>
+          <tr><td><code>VIBRATE</code></td><td>A short tick confirming a signal left the phone. You can switch this off in Settings.</td></tr>
+          <tr><td><code>POST_NOTIFICATIONS</code></td><td>One notification, only when your sleep timer fires. Breeze asks for this <em>when you set a timer</em>, never at launch, and the app works fine if you decline.</td></tr>
+          <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>So a sleep timer you set survives a restart.</td></tr>
+        </tbody>
+      </table>
+      <p>No location, no camera, no microphone, no contacts, no photos or files, no phone state, no foreground
+        service, no <code>QUERY_ALL_PACKAGES</code>, and no exact-alarm permission.</p>
+
+      <h2 id="safety">How this maps to the Google Play Data safety labels</h2>
+      <table>
+        <thead><tr><th>Data type</th><th>Collected</th><th>Shared</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Device or other IDs</strong> (advertising ID)</td><td><strong>Yes</strong></td><td><strong>Yes</strong></td><td>By Google&rsquo;s ad SDK, to serve and measure the banner. Not by Breeze.</td></tr>
+          <tr><td>Personal info, name, email address</td><td>No</td><td>No</td><td>Never requested &mdash; there is no account</td></tr>
+          <tr><td>Location, precise or approximate</td><td>No</td><td>No</td><td>Never requested</td></tr>
+          <tr><td>App activity and interactions</td><td>No</td><td>No</td><td>No analytics SDK of any kind</td></tr>
+          <tr><td>Crash logs and diagnostics</td><td>No</td><td>No</td><td>No crash-reporting SDK</td></tr>
+          <tr><td>Photos, files, contacts, messages, financial info</td><td>No</td><td>No</td><td>Never requested</td></tr>
+          <tr><td>Your air conditioners, their names and their settings</td><td>No</td><td>No</td><td>Stays on your device</td></tr>
+        </tbody>
+      </table>
+      <p>All data the ad SDK transmits is encrypted in transit.</p>
+
+      <h2 id="delete">Deleting your data</h2>
+      <ul>
+        <li><strong>One air conditioner:</strong> open it, tap the gear, then <em>Delete</em>. Its name and settings
+          are removed from your phone; nothing is sent to the air conditioner itself.</li>
+        <li><strong>Everything the app saved:</strong> uninstall it, or use <strong>Android Settings &rarr; Apps
+          &rarr; Breeze &rarr; Storage &rarr; Clear data</strong>.</li>
+        <li><strong>Your advertising ID:</strong> reset or delete it in <strong>Android Settings &rarr; Google
+          &rarr; Ads</strong>. That is a device-level control and applies to every app, not just this one.</li>
+      </ul>
+      <p>Because nothing of yours ever reaches us, there is no account for us to export or erase on request &mdash;
+        everything the app knows is in your own phone&rsquo;s storage, and clearing the app&rsquo;s data removes all
+        of it.</p>
+
+      <h2 id="master">The rest of the policy</h2>
+      <p>Your rights, legal bases, retention periods, international transfers, children, security and contact details
+        are all in the <a href="{{BASE}}privacy.html">Ampliply master privacy policy</a>, which forms part of this
+        document.</p>
+      <p>Questions about this app specifically: <a href="mailto:support@ampliply.com?subject=Breeze%20privacy">support@ampliply.com</a>.</p>
+      <hr>
+      <p class="dim">Breeze is made by Ampliply. It is not affiliated with, endorsed by or sponsored by any
+        air-conditioner manufacturer. Brand names in the app and its store listing are used only to describe which
+        units Breeze can control.</p>
+      <p class="dim">Last updated {{UPDATED}}</p>
+    </div>
+  </div>
+</section>

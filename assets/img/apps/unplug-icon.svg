@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Unplug: Auto Offline icon">
-  <defs>
-    <linearGradient id="ub" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#312E81"/><stop offset="1" stop-color="#0F766E"/>
-    </linearGradient>
-  </defs>
-  <rect width="108" height="108" rx="26" fill="url(#ub)"/>
-  <path fill="#FFFFFF" d="M52,30 A24,24 0 1,0 74.2,63.2 A20,20 0 0,1 52,30 Z"/>
-  <path fill="#FDE68A" d="M69,38 l2,5 5,2 -5,2 -2,5 -2,-5 -5,-2 5,-2z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Unplug: Auto Offline app icon"><defs><linearGradient id="honey" x1="0" y1="0" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC83D"/><stop offset="1" stop-color="#F08C00"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#honey)"/><path d="M32.16 38.13A27.0 27.0 0 1 0 75.84 38.13" stroke="#17131F" stroke-width="11.0" stroke-linecap="round" fill="none"/><path fill="#17131F" d="M40.5 29.5a4.5 4.5 0 0 1 9.0 0V53.5a4.5 4.5 0 0 1 -9.0 0ZM58.5 29.5a4.5 4.5 0 0 1 9.0 0V53.5a4.5 4.5 0 0 1 -9.0 0Z"/></svg>

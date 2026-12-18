@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy: Kilo: Compress Photo to KB — Ampliply</title>
-<meta name="description" content="App-specific privacy disclosures for Kilo: Compress Photo to KB. Photos are compressed entirely on your device and are never uploaded.">
+<meta name="description" content="App-specific privacy disclosures for Kilo: Compress Photo to KB. No internet permission, no ads and no data collection — photos are compressed entirely on your device.">
 <link rel="canonical" href="https://ampliply.com/privacy/kilo.html">
 <meta name="theme-color" content="#07080C" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
 <meta property="og:site_name" content="Ampliply">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Privacy policy: Kilo: Compress Photo to KB — Ampliply">
-<meta property="og:description" content="App-specific privacy disclosures for Kilo: Compress Photo to KB. Photos are compressed entirely on your device and are never uploaded.">
+<meta property="og:description" content="App-specific privacy disclosures for Kilo: Compress Photo to KB. No internet permission, no ads and no data collection — photos are compressed entirely on your device.">
 <meta property="og:url" content="https://ampliply.com/privacy/kilo.html">
 <meta property="og:image" content="https://ampliply.com/assets/img/brand/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -55,10 +55,11 @@
     <p class="crumbs"><a href="../index.html">Ampliply</a><span>/</span><a href="../privacy.html">Privacy</a><span>/</span>Kilo: Compress Photo to KB</p>
     <span class="eyebrow">App privacy supplement</span>
     <h1>Privacy policy: Kilo: Compress Photo to KB</h1>
-    <p class="lede measure">What this app does with your photos &mdash; which is nothing except compress them, on your
-      phone, where they stay. It sits alongside the <a href="../privacy.html" style="color:var(--accent-text)">Ampliply
-      master privacy policy</a>, which covers advertising, your rights and everything common to our apps.</p>
-    <p class="dim">Last updated 29 November 2026 &middot; Package <code>app.kilo.compressor</code></p>
+    <p class="lede measure">Kilo has no internet permission at all. It cannot send your photos anywhere, because
+      Android will not let it open a connection. It sits alongside the
+      <a href="../privacy.html" style="color:var(--accent-text)">Ampliply master privacy policy</a>, which
+      covers your rights and everything common to our apps.</p>
+    <p class="dim">Last updated 1 December 2026 &middot; Package <code>com.ampliply.photoresizer</code></p>
   </div>
 </section>
 
@@ -67,12 +68,12 @@
     <aside class="toc" aria-label="On this page">
       <p>On this page</p>
       <ol>
+        <li><a href="#offline">No network, no ads, no SDKs</a></li>
         <li><a href="#photos">Your photos never leave your phone</a></li>
         <li><a href="#picker">How Kilo reaches your photos</a></li>
         <li><a href="#exif">EXIF and location data</a></li>
         <li><a href="#device">What is stored on your phone</a></li>
         <li><a href="#permissions">Permissions</a></li>
-        <li><a href="#ads">Advertising</a></li>
         <li><a href="#safety">Play Data safety</a></li>
         <li><a href="#delete">Deleting your data</a></li>
         <li><a href="#master">Master policy</a></li>
@@ -81,61 +82,80 @@
 
     <div class="prose">
       <div class="callout">
-        <p><strong>The one thing worth knowing.</strong> Kilo has no server and no upload. Every photo you add is read,
-          resized, compressed and written entirely on your own device. We cannot see your photos, because there is no
-          mechanism by which they could ever reach us.</p>
-        <p>You can check this yourself in about ten seconds: turn on airplane mode and compress a photo. It works
-          exactly as it always does.</p>
+        <p><strong>The one thing worth knowing.</strong> Kilo does not request the <code>INTERNET</code>
+          permission. Not for ads, not for analytics, not for anything. An Android app without that permission
+          cannot open a network connection even if it tried, so your photos physically cannot be uploaded.</p>
+        <p>You can check this yourself in two ways: turn on airplane mode and compress a photo &mdash; it works
+          exactly as it always does &mdash; or open <strong>Android Settings &rarr; Apps &rarr; Kilo &rarr;
+          Permissions</strong> and see that there is nothing there.</p>
       </div>
+
+      <h2 id="offline">No network, no ads, no third-party SDKs</h2>
+      <p>Most apps in this category are paid for by advertising, and advertising is where the data collection
+        comes from. Kilo version&nbsp;1.0 simply does not have any:</p>
+      <ul>
+        <li><strong>No advertising.</strong> No banners, no full-screen ads, no rewarded ads, and no feature that
+          waits for an ad to load before it will run.</li>
+        <li><strong>No analytics, attribution, crash-reporting, A/B&#8209;testing or session-replay SDK.</strong>
+          There is no third-party code in the app at all beyond Google's own Android UI libraries.</li>
+        <li><strong>No advertising ID.</strong> Kilo does not read it and the app does not carry the
+          <code>AD_ID</code> permission.</li>
+        <li><strong>No account, no sign-in, no email address</strong>, and no identifier of ours that follows you
+          between sessions.</li>
+      </ul>
+      <p>The <a href="../privacy.html#ads">advertising section of the master policy</a> therefore does
+        <strong>not apply to this app</strong>. If that ever changes, this page will say so before the version that
+        changes it reaches you.</p>
 
       <h2 id="photos">Your photos never leave your phone</h2>
       <p>Compression is arithmetic, and your phone is perfectly capable of doing it. So it does.</p>
       <ul>
-        <li>Images are decoded, rotated, resized and re&#8209;encoded by your device&rsquo;s own processor. <strong>No image
-          data is transmitted anywhere</strong> &mdash; not to us, not to a third party, not &ldquo;for processing&rdquo;,
-          not in aggregate, not anonymised.</li>
-        <li>Finished images are written to the app&rsquo;s <strong>private cache</strong>, inside Android&rsquo;s per&#8209;app
-          sandbox, where no other app can read them. They sit there only until you save or share them.</li>
-        <li>That cache is <strong>cleared when you start a new job and again the next time the app starts</strong>, so a
-          crash or a force&#8209;stop does not leave your photos lying around.</li>
-        <li><strong>Save to Gallery</strong> writes the finished file to <code>Pictures/Kilo</code> on your own device.
-          <strong>Share</strong> hands it to whichever app you pick, which then handles it under its own privacy policy
-          &mdash; that part is between you and that app.</li>
+        <li>Images are decoded, rotated, resized and re&#8209;encoded by your device&rsquo;s own processor.
+          <strong>No image data is transmitted anywhere</strong> &mdash; not to us, not to a third party, not
+          &ldquo;for processing&rdquo;, not in aggregate, not anonymised.</li>
+        <li>Finished images are written to the app&rsquo;s <strong>private cache</strong>, inside Android&rsquo;s
+          per&#8209;app sandbox, where no other app can read them. They sit there only until you save or share them.</li>
+        <li>That cache is <strong>cleared when you start a new job and again the next time the app starts</strong>,
+          so a crash or a force&#8209;stop does not leave your photos lying around.</li>
+        <li><strong>Save to Gallery</strong> writes the finished file to <code>Pictures/Kilo</code> on your own
+          device. <strong>Share</strong> hands it to whichever app you pick, which then handles it under its own
+          privacy policy &mdash; that part is between you and that app.</li>
       </ul>
 
       <h2 id="picker">How Kilo reaches your photos</h2>
       <p>Through Android&rsquo;s own system photo picker, and only that. This matters more than it sounds:</p>
       <ul>
-        <li>Kilo requests <strong>no gallery permission at all</strong> &mdash; not <code>READ_MEDIA_IMAGES</code>, not
-          <code>READ_EXTERNAL_STORAGE</code>, not <code>MANAGE_EXTERNAL_STORAGE</code>, on any Android version.</li>
+        <li>Kilo requests <strong>no gallery permission at all</strong> &mdash; not <code>READ_MEDIA_IMAGES</code>,
+          not <code>READ_EXTERNAL_STORAGE</code>, not <code>MANAGE_EXTERNAL_STORAGE</code>, on any Android version.</li>
         <li>The picker is run by Android, not by us. It hands the app access to <strong>the specific photos you
-          selected</strong> and nothing else. Kilo cannot browse, index, count or see the rest of your gallery, because
-          Android does not let it.</li>
+          selected</strong> and nothing else. Kilo cannot browse, index, count or see the rest of your gallery,
+          because Android does not let it.</li>
         <li>You may notice Android&rsquo;s own banner saying &ldquo;Kilo will only have access to the photos you
           select&rdquo;. That is the operating system vouching for the above, which is better than us doing it.</li>
-        <li>You can also share a photo <em>into</em> Kilo from another app. In that case the sending app grants access
-          to that one image, in the same limited way.</li>
+        <li>You can also share a photo <em>into</em> Kilo from another app. In that case the sending app grants
+          access to that one image, in the same limited way.</li>
       </ul>
 
       <h2 id="exif">EXIF and location data</h2>
-      <p>Photos carry hidden metadata: the camera model, the exact time, and often the <strong>GPS coordinates of where
-        the photo was taken</strong>. If you are uploading a photo to a government portal, a job board or a bank form,
-        that is usually the last thing you want travelling with it.</p>
+      <p>Photos carry hidden metadata: the camera model, the exact time, and often the <strong>GPS coordinates of
+        where the photo was taken</strong>. If you are uploading a photo to a government portal, a job board or a
+        bank form, that is usually the last thing you want travelling with it.</p>
       <ul>
         <li><strong>Kilo removes all of it by default.</strong> A compressed file comes out with no EXIF segment,
           because the encoder simply does not write one.</li>
-        <li>There is one exception, and it is in your hands: the <strong>&ldquo;Keep EXIF &amp; location data&rdquo;</strong>
-          switch, off unless you turn it on. With it on, those tags are copied into the output file <em>on your
-          device</em>.</li>
-        <li>Either way, Kilo never reads your metadata for any purpose of its own, and never transmits it.</li>
+        <li>There is one exception, and it is in your hands: the <strong>&ldquo;Keep EXIF &amp; location
+          data&rdquo;</strong> switch, off unless you turn it on. With it on, those tags are copied into the output
+          file <em>on your device</em>.</li>
+        <li>Either way, Kilo never reads your metadata for any purpose of its own, and could not transmit it if it
+          wanted to.</li>
       </ul>
-      <p>Where a photo is already under your target size and needs no change, Kilo copies the original bytes rather than
-        re&#8209;encoding them &mdash; this preserves quality perfectly. In that one case the metadata comes along with the
-        copy, so Kilo then strips it from the copy unless you asked to keep it.</p>
+      <p>Where a photo is already under your target size and needs no change, Kilo copies the original bytes rather
+        than re&#8209;encoding them &mdash; this preserves quality perfectly. In that one case the metadata comes
+        along with the copy, so Kilo then strips it from the copy unless you asked to keep it.</p>
 
       <h2 id="device">What is stored on your phone</h2>
-      <p>All of it lives in the app&rsquo;s private settings file, inside Android&rsquo;s per&#8209;app sandbox, and none of it
-        is transmitted anywhere.</p>
+      <p>All of it lives in the app&rsquo;s private settings file, inside Android&rsquo;s per&#8209;app sandbox, and
+        none of it is transmitted anywhere.</p>
       <table>
         <thead><tr><th>What</th><th>Why</th></tr></thead>
         <tbody>
@@ -143,75 +163,59 @@
           <tr><td>Setups you saved and named yourself, such as &ldquo;College form&rdquo;</td><td>So you only type the numbers once</td></tr>
           <tr><td>Your last 20 jobs: the date, how many photos, total size before and after, and the settings used</td><td>The History screen. <strong>No image data and no filenames are kept</strong> &mdash; only counts and sizes.</td></tr>
           <tr><td>Your theme choice, and whether you have launched the app before</td><td>Your preference, and so the picker only opens itself on the very first run</td></tr>
-          <tr><td>Your advertising consent answer, where the consent form applies</td><td>Recorded by Google&rsquo;s User Messaging Platform so you are not asked repeatedly</td></tr>
         </tbody>
       </table>
-      <p>There is no account, no sign&#8209;in, no email address, no device fingerprint of ours and no identifier that
-        follows you between sessions.</p>
+      <p>That is the complete list. There is nothing else, and none of it describes you.</p>
 
       <h2 id="permissions">Permissions and why each one exists</h2>
+      <p>On Android&nbsp;10 and newer, Kilo requests <strong>no permissions whatsoever</strong>. On Android&nbsp;9
+        and older there is exactly one:</p>
       <table>
         <thead><tr><th>Permission</th><th>Why the app needs it</th></tr></thead>
         <tbody>
-          <tr><td><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code></td><td>To load the single banner advertisement. Nothing else in the app uses the network.</td></tr>
-          <tr><td><code>WRITE_EXTERNAL_STORAGE</code>, capped at Android&nbsp;9 (<code>maxSdkVersion&nbsp;28</code>)</td><td>To write a finished image into <code>Pictures/Kilo</code> on older versions of Android. On Android&nbsp;10 and newer the app saves through MediaStore and needs no storage permission at all.</td></tr>
-          <tr><td><code>AD_ID</code></td><td>Added by the Google Mobile Ads SDK so ads can be served and measured</td></tr>
+          <tr><td><code>WRITE_EXTERNAL_STORAGE</code>, capped at Android&nbsp;9 (<code>maxSdkVersion&nbsp;28</code>)</td><td>To write a finished image into <code>Pictures/Kilo</code> on older versions of Android. From Android&nbsp;10 the app saves through MediaStore, which needs no permission, so the request is not even made on a modern phone.</td></tr>
         </tbody>
       </table>
-      <p>That is the complete list. No gallery read permission, no camera, no location, no contacts, no microphone, no
-        foreground service, and no <code>QUERY_ALL_PACKAGES</code>.</p>
-
-      <h2 id="ads">Advertising in this app</h2>
-      <p>Kilo shows <strong>one</strong> Google AdMob banner, on the results screen, <em>after</em> your photos have
-        already been compressed, in a slot below the Save and Share buttons.</p>
-      <ul>
-        <li>There are <strong>no full&#8209;screen ads and no rewarded ads</strong>, anywhere in the app.</li>
-        <li><strong>No feature is ever withheld until you watch an advertisement.</strong> Compression runs with your
-          phone in airplane mode, every time. We consider this part of the product, not a setting.</li>
-        <li>There are no ads at all on the home screen, the progress screen, the before/after comparison, Settings or
-          History.</li>
-      </ul>
-      <p>The data Google processes for advertising is listed in the <a href="../privacy.html#ads">master
-        policy</a>. In the EEA, the UK and Switzerland the consent form appears before any advertisement is requested.
-        To change your answer later, open <strong>Settings &rarr; Privacy options</strong> in the app.</p>
+      <p>No internet, no gallery read, no camera, no location, no contacts, no microphone, no foreground service and
+        no <code>QUERY_ALL_PACKAGES</code>.</p>
 
       <h2 id="safety">How this maps to the Google Play Data safety labels</h2>
+      <p>Kilo collects no data and shares no data. Every row is a &ldquo;no&rdquo;:</p>
       <table>
-        <thead><tr><th>Data type</th><th>Collected</th><th>Shared</th><th>By whom, and why</th></tr></thead>
+        <thead><tr><th>Data type</th><th>Collected</th><th>Shared</th><th>Notes</th></tr></thead>
         <tbody>
           <tr><td><strong>Photos and videos</strong></td><td><strong>No</strong></td><td><strong>No</strong></td><td>Processed entirely on your device and never transmitted</td></tr>
           <tr><td>Files and documents</td><td>No</td><td>No</td><td>Only the images you pick, and only on your device</td></tr>
-          <tr><td>Device or other IDs (advertising ID)</td><td>Yes</td><td>Yes</td><td>Google AdMob &mdash; advertising, analytics, fraud prevention</td></tr>
-          <tr><td>App interactions (ad interactions)</td><td>Yes</td><td>Yes</td><td>Google AdMob &mdash; advertising, measurement</td></tr>
-          <tr><td>Diagnostics (ad SDK errors, performance)</td><td>Yes</td><td>Yes</td><td>Google AdMob &mdash; analytics</td></tr>
-          <tr><td>Approximate location (derived from IP)</td><td>Yes</td><td>Yes</td><td>Google AdMob &mdash; advertising</td></tr>
-          <tr><td>Precise location</td><td>No</td><td>No</td><td>Never requested. Photo GPS tags are stripped by default.</td></tr>
+          <tr><td>Device or other IDs</td><td>No</td><td>No</td><td>No advertising ID, no device identifier</td></tr>
+          <tr><td>App activity and interactions</td><td>No</td><td>No</td><td>No analytics SDK of any kind</td></tr>
+          <tr><td>Crash logs and diagnostics</td><td>No</td><td>No</td><td>No crash-reporting SDK</td></tr>
+          <tr><td>Location, precise or approximate</td><td>No</td><td>No</td><td>Never requested. Photo GPS tags are stripped by default.</td></tr>
+          <tr><td>Personal info, contacts, messages, financial info</td><td>No</td><td>No</td><td>Never requested</td></tr>
           <tr><td>Your settings, saved setups and job history</td><td>No</td><td>No</td><td>Stays on your device</td></tr>
         </tbody>
       </table>
 
       <h2 id="delete">Deleting your data</h2>
       <ul>
-        <li><strong>Finished images waiting to be saved:</strong> they are cleared automatically when you start another
-          job and when the app next starts. Nothing is kept once you leave.</li>
+        <li><strong>Finished images waiting to be saved:</strong> they are cleared automatically when you start
+          another job and when the app next starts. Nothing is kept once you leave.</li>
         <li><strong>Your job history:</strong> open <strong>History</strong> in the app and tap <em>Clear history</em>.</li>
-        <li><strong>Everything the app saved:</strong> uninstall it, or use <strong>Android Settings &rarr; Apps &rarr;
-          Kilo &rarr; Storage &rarr; Clear data</strong>.</li>
-        <li><strong>Images you chose to save:</strong> they are ordinary files in <code>Pictures/Kilo</code>. Delete them
-          from your gallery app like any other photo.</li>
-        <li><strong>Advertising data held by Google:</strong> reset or delete your advertising ID in
-          <strong>Android Settings &rarr; Google &rarr; All services &rarr; Ads</strong>.</li>
+        <li><strong>Everything the app saved:</strong> uninstall it, or use <strong>Android Settings &rarr; Apps
+          &rarr; Kilo &rarr; Storage &rarr; Clear data</strong>.</li>
+        <li><strong>Images you chose to save:</strong> they are ordinary files in <code>Pictures/Kilo</code>. Delete
+          them from your gallery app like any other photo.</li>
       </ul>
-      <p>Because nothing is stored off your device, there is no account for us to export or erase on request &mdash;
-        everything the app knows is in your own phone&rsquo;s storage, and clearing the app&rsquo;s data removes all of it.</p>
+      <p>Because nothing ever leaves your device, there is no account for us to export or erase on request &mdash;
+        everything the app knows is in your own phone&rsquo;s storage, and clearing the app&rsquo;s data removes all
+        of it.</p>
 
       <h2 id="master">The rest of the policy</h2>
       <p>Your rights, legal bases, retention periods, international transfers, children, security and contact details
         are all in the <a href="../privacy.html">Ampliply master privacy policy</a>, which forms part of this
-        document.</p>
+        document. Its advertising section does not apply to Kilo, as explained above.</p>
       <p>Questions about this app specifically: <a href="mailto:support@ampliply.com?subject=Kilo%20privacy">support@ampliply.com</a>.</p>
       <hr>
-      <p class="dim">Last updated 29 November 2026</p>
+      <p class="dim">Last updated 1 December 2026</p>
     </div>
   </div>
 </section>
@@ -232,6 +236,7 @@
           <li><a href="../apps/tv-remote.html">TV Remote for Samsung</a></li>
           <li><a href="../apps/unplug.html">Unplug: Auto Offline</a></li>
           <li><a href="../apps/kilo.html">Kilo: Compress Photo to KB</a></li>
+          <li><a href="../apps/breeze.html">Breeze: Universal AC Remote</a></li>
           <li><a href="../index.html#roadmap">What&rsquo;s next</a></li>
         </ul>
       </div>
@@ -242,6 +247,7 @@
           <li><a href="../privacy/tv-remote.html">TV Remote privacy</a></li>
           <li><a href="../privacy/unplug.html">Unplug privacy</a></li>
           <li><a href="../privacy/kilo.html">Kilo privacy</a></li>
+          <li><a href="../privacy/breeze.html">Breeze privacy</a></li>
           <li><a href="../terms.html">Terms of use</a></li>
         </ul>
       </div>

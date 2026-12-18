@@ -150,7 +150,7 @@ Netlify and Cloudflare Pages, and GitHub Pages reads neither — it serves the r
 2. **`app-ads.txt`.** Open it and follow the TODO at the top — it needs your real AdMob publisher
    ID, and each app's Play listing must point at `https://ampliply.com` as the developer website.
 3. **Play Store URLs.** The site links to
-   `play.google.com/store/apps/details?id=com.kiranjadhav.tvremote` and `...?id=app.unplug.autooffline`.
+   `play.google.com/store/apps/details?id=com.ampliply.tvremote` and `...?id=com.ampliply.digitaldetox`.
    Check both resolve once the apps are published; if a package name changed, search the HTML for
    the old id.
 4. **Legal identity.** GDPR Art. 13 asks a controller to identify itself. If you trade as a

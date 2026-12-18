@@ -21,7 +21,12 @@ SITE_URL="https://ampliply.com"
 # actually changes, so a document is never re-dated just because another one was —
 # pass an 8th argument to build_page to override it for that page.
 UPDATED="27 November 2026"
-UPDATED_KILO="29 November 2026"
+# Pages whose text actually changed in a given round. Everything else keeps $UPDATED.
+UPDATED_CURRENT="1 December 2026"
+# 18 December: the master policy gained a fourth app supplement, and the Breeze policy
+# was corrected — it had claimed infrared transmission needs no Android permission, which
+# is wrong; TRANSMIT_IR is real and the app declares it.
+UPDATED_BREEZE="18 December 2026"
 
 esc() { printf '%s' "$1" | sed -e 's/[&/\]/\\&/g'; }
 
@@ -114,6 +119,7 @@ emit_footer() { # $1 base
           <li><a href="${base}apps/tv-remote.html">TV Remote for Samsung</a></li>
           <li><a href="${base}apps/unplug.html">Unplug: Auto Offline</a></li>
           <li><a href="${base}apps/kilo.html">Kilo: Compress Photo to KB</a></li>
+          <li><a href="${base}apps/breeze.html">Breeze: Universal AC Remote</a></li>
           <li><a href="${base}index.html#roadmap">What&rsquo;s next</a></li>
         </ul>
       </div>
@@ -124,6 +130,7 @@ emit_footer() { # $1 base
           <li><a href="${base}privacy/tv-remote.html">TV Remote privacy</a></li>
           <li><a href="${base}privacy/unplug.html">Unplug privacy</a></li>
           <li><a href="${base}privacy/kilo.html">Kilo privacy</a></li>
+          <li><a href="${base}privacy/breeze.html">Breeze privacy</a></li>
           <li><a href="${base}terms.html">Terms of use</a></li>
         </ul>
       </div>
@@ -180,6 +187,11 @@ build_page apps/unplug.html        app-unplug.html       "../" apps \
   "Unplug pauses your phone's internet a few minutes after you lock it, so notifications stop pulling you back. Calls and SMS keep working." \
   "/apps/unplug.html"
 
+build_page apps/breeze.html        app-breeze.html       "../" apps \
+  "Breeze: Universal AC Remote — Ampliply" \
+  "Control any air conditioner from your Android phone's infrared blaster. 62 brands, no Wi-Fi, no pairing, no account — and no ads on the remote." \
+  "/apps/breeze.html"
+
 build_page apps/kilo.html          app-kilo.html         "../" apps \
   "Kilo: Compress Photo to KB — Ampliply" \
   "Type the size your upload form asks for and Kilo returns your photo at or under it, as close to it as the format allows. Offline, no ad gate, no upload." \
@@ -188,22 +200,27 @@ build_page apps/kilo.html          app-kilo.html         "../" apps \
 build_page privacy.html            privacy.html          ""    privacy \
   "Privacy policy — Ampliply" \
   "The Ampliply privacy policy: what our apps store on your device, the advertising data Google AdMob processes, and your rights." \
-  "/privacy.html" "$UPDATED_KILO"
+  "/privacy.html" "$UPDATED_BREEZE"
 
 build_page privacy/tv-remote.html  privacy-tv-remote.html "../" privacy \
   "Privacy policy: TV Remote for Samsung Smart TV — Ampliply" \
   "App-specific privacy disclosures for TV Remote for Samsung Smart TV, alongside the Ampliply master privacy policy." \
-  "/privacy/tv-remote.html"
+  "/privacy/tv-remote.html" "$UPDATED_CURRENT"
 
 build_page privacy/unplug.html     privacy-unplug.html   "../" privacy \
   "Privacy policy: Unplug: Auto Offline — Ampliply" \
   "App-specific privacy disclosures for Unplug: Auto Offline, including how its local VPN works and what it never does with your traffic." \
   "/privacy/unplug.html"
 
+build_page privacy/breeze.html     privacy-breeze.html   "../" privacy \
+  "Privacy policy: Breeze: Universal AC Remote — Ampliply" \
+  "App-specific privacy disclosures for Breeze: Universal AC Remote. No account, no server and no analytics — only Google's ad SDK, for one banner." \
+  "/privacy/breeze.html" "$UPDATED_BREEZE"
+
 build_page privacy/kilo.html       privacy-kilo.html     "../" privacy \
   "Privacy policy: Kilo: Compress Photo to KB — Ampliply" \
-  "App-specific privacy disclosures for Kilo: Compress Photo to KB. Photos are compressed entirely on your device and are never uploaded." \
-  "/privacy/kilo.html" "$UPDATED_KILO"
+  "App-specific privacy disclosures for Kilo: Compress Photo to KB. No internet permission, no ads and no data collection — photos are compressed entirely on your device." \
+  "/privacy/kilo.html" "$UPDATED_CURRENT"
 
 build_page terms.html              terms.html            ""    "" \
   "Terms of use — Ampliply" \
