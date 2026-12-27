@@ -27,6 +27,9 @@ UPDATED_CURRENT="1 December 2026"
 # was corrected — it had claimed infrared transmission needs no Android permission, which
 # is wrong; TRANSMIT_IR is real and the app declares it.
 UPDATED_BREEZE="18 December 2026"
+# 27 December: Plip added. The master policy gained its supplement, and it and the terms
+# stopped saying every app is ad-supported.
+UPDATED_PLIP="27 December 2026"
 
 esc() { printf '%s' "$1" | sed -e 's/[&/\]/\\&/g'; }
 
@@ -120,6 +123,7 @@ emit_footer() { # $1 base
           <li><a href="${base}apps/unplug.html">Unplug: Auto Offline</a></li>
           <li><a href="${base}apps/kilo.html">Kilo: Compress Photo to KB</a></li>
           <li><a href="${base}apps/breeze.html">Breeze: Universal AC Remote</a></li>
+          <li><a href="${base}apps/plip.html">Plip: Speaker Cleaner Sound</a></li>
           <li><a href="${base}index.html#roadmap">What&rsquo;s next</a></li>
         </ul>
       </div>
@@ -131,6 +135,7 @@ emit_footer() { # $1 base
           <li><a href="${base}privacy/unplug.html">Unplug privacy</a></li>
           <li><a href="${base}privacy/kilo.html">Kilo privacy</a></li>
           <li><a href="${base}privacy/breeze.html">Breeze privacy</a></li>
+          <li><a href="${base}privacy/plip.html">Plip privacy</a></li>
           <li><a href="${base}terms.html">Terms of use</a></li>
         </ul>
       </div>
@@ -192,6 +197,11 @@ build_page apps/breeze.html        app-breeze.html       "../" apps \
   "Control any air conditioner from your Android phone's infrared blaster. 62 brands, no Wi-Fi, no pairing, no account — and no ads on the remote." \
   "/apps/breeze.html"
 
+build_page apps/plip.html          app-plip.html         "../" apps \
+  "Plip: Speaker Cleaner Sound — Ampliply" \
+  "A tone generator that can help push water droplets and loose dust out of your phone's speaker grille. Results vary. Free, no ads, no internet permission." \
+  "/apps/plip.html"
+
 build_page apps/kilo.html          app-kilo.html         "../" apps \
   "Kilo: Compress Photo to KB — Ampliply" \
   "Type the size your upload form asks for and Kilo returns your photo at or under it, as close to it as the format allows. Offline, no ad gate, no upload." \
@@ -200,7 +210,7 @@ build_page apps/kilo.html          app-kilo.html         "../" apps \
 build_page privacy.html            privacy.html          ""    privacy \
   "Privacy policy — Ampliply" \
   "The Ampliply privacy policy: what our apps store on your device, the advertising data Google AdMob processes, and your rights." \
-  "/privacy.html" "$UPDATED_BREEZE"
+  "/privacy.html" "$UPDATED_PLIP"
 
 build_page privacy/tv-remote.html  privacy-tv-remote.html "../" privacy \
   "Privacy policy: TV Remote for Samsung Smart TV — Ampliply" \
@@ -217,6 +227,11 @@ build_page privacy/breeze.html     privacy-breeze.html   "../" privacy \
   "App-specific privacy disclosures for Breeze: Universal AC Remote. No account, no server and no analytics — only Google's ad SDK, for one banner." \
   "/privacy/breeze.html" "$UPDATED_BREEZE"
 
+build_page privacy/plip.html       privacy-plip.html     "../" privacy \
+  "Privacy policy: Plip: Speaker Cleaner Sound — Ampliply" \
+  "App-specific privacy disclosures for Plip: Speaker Cleaner Sound. No ads, no internet permission and no data collected or shared." \
+  "/privacy/plip.html" "$UPDATED_PLIP"
+
 build_page privacy/kilo.html       privacy-kilo.html     "../" privacy \
   "Privacy policy: Kilo: Compress Photo to KB — Ampliply" \
   "App-specific privacy disclosures for Kilo: Compress Photo to KB. No internet permission, no ads and no data collection — photos are compressed entirely on your device." \
@@ -225,7 +240,7 @@ build_page privacy/kilo.html       privacy-kilo.html     "../" privacy \
 build_page terms.html              terms.html            ""    "" \
   "Terms of use — Ampliply" \
   "The terms that apply when you use an Ampliply app or this website." \
-  "/terms.html"
+  "/terms.html" "$UPDATED_PLIP"
 
 build_page support.html            support.html          ""    support \
   "Support — Ampliply" \

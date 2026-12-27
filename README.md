@@ -15,10 +15,12 @@ index.html              Home — hero, portfolio, approach, roadmap
 apps/tv-remote.html     TV Remote for Samsung Smart TV
 apps/unplug.html        Unplug: Auto Offline
 apps/kilo.html          Kilo: Compress Photo to KB  (in testing, not on Play yet)
+apps/plip.html          Plip: Speaker Cleaner Sound  (in testing, not on Play yet)
 privacy.html            Master privacy policy  (all apps + this site)
 privacy/tv-remote.html  App supplement — give THIS url to Play Console
 privacy/unplug.html     App supplement — give THIS url to Play Console
 privacy/kilo.html       App supplement — give THIS url to Play Console
+privacy/plip.html       App supplement — give THIS url to Play Console
 terms.html              Terms of use
 support.html            Support, contact and FAQ
 brand.html              Visual brand sheet
@@ -49,6 +51,7 @@ Give Google Play Console the **supplement URL** for each app, not the master:
 | TV Remote for Samsung Smart TV | `https://ampliply.com/privacy/tv-remote.html` |
 | Unplug: Auto Offline | `https://ampliply.com/privacy/unplug.html` |
 | Kilo: Compress Photo to KB | `https://ampliply.com/privacy/kilo.html` |
+| Plip: Speaker Cleaner Sound | `https://ampliply.com/privacy/plip.html` |
 
 That is what Google expects (a policy that comprehensively covers *that* app), while the shared
 legal text stays in one file instead of drifting out of sync across copies. Set the same
@@ -161,7 +164,7 @@ Netlify and Cloudflare Pages, and GitHub Pages reads neither — it serves the r
    carries "In testing" and a `hello@` mailto instead, because it is not published yet. When it
    goes live, swap that badge and add the Play button — the markup is in
    `tools/src/index.html` and `tools/src/app-kilo.html`, and the home page heading
-   ("Two apps live. A third in testing.") and the hero stat ("2 apps on Google Play") need the
+   ("Two apps live. Three in testing.") and the hero stat ("2 apps on Google Play") need the
    same edit.
 6. **`PRIVACY_POLICY_URL`.** Done — the Unplug project's `app/build.gradle.kts` now points at
    `https://ampliply.com/privacy/unplug.html`. It needs a rebuild to take effect, and the link
